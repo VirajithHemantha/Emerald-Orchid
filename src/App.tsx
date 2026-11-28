@@ -430,8 +430,6 @@ export default function WeddingInvitation() {
               className="min-h-[100dvh] w-full flex items-center justify-center p-4 md:p-12 relative overflow-hidden bg-center bg-cover"
               style={{ backgroundImage: "url('/ChatGPT Image Aug 29, 2026, 04_06_21 AM.png')" }}
             >
-              {/* White wash so the background reads white, not green */}
-              <div className="absolute inset-0 bg-white/50 pointer-events-none" />
               {/* Background texture (optional, keep for effect) */}
               <div className="absolute inset-0 opacity-[0.03] paper-grain" />
 
