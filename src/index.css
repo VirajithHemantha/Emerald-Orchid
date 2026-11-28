@@ -8,30 +8,38 @@
   --font-montserrat: "Montserrat", sans-serif;
   --font-playball: "Playball", cursive;
 
-  --color-sage: #86efac;
+  --color-sage: #8dbda0;
   --color-paper: #FFFFFF;
 
-  --color-theme-50: #f0fdf4;
-  --color-theme-100: #dcfce7;
-  --color-theme-200: #bbf7d0;
-  --color-theme-300: #86efac;
-  --color-theme-400: #4ade80;
-  --color-theme-500: #22c55e;
-  --color-theme-600: #16a34a;
-  --color-theme-700: #15803d;
-  --color-theme-800: #166534;
-  --color-theme-900: #14532d;
+  /* Palette: White 80% · Green 15% · Gold 5% */
+  --color-theme-50: #f1f7f3;
+  --color-theme-100: #dcebe1;
+  --color-theme-200: #b9d7c4;
+  --color-theme-300: #8dbda0;
+  --color-theme-400: #5e9e78;
+  --color-theme-500: #3d8159;
+  --color-theme-600: #2c6846;
+  --color-theme-700: #23533a;
+  --color-theme-800: #1d4430;
+  --color-theme-900: #163626;
+
+  --color-gold-100: #f6edd2;
+  --color-gold-200: #ecdba6;
+  --color-gold-300: #dfc276;
+  --color-gold-400: #cfa84f;
+  --color-gold-500: #b8913a;
+  --color-gold-600: #957330;
 }
 
 .silver-border {
-  border: 2px solid #86efac;
+  border: 2px solid #cfa84f;
   box-shadow: 
     0 0 0 1px rgba(255, 255, 255, 0.4),
-    inset 0 0 10px rgba(134, 239, 172, 0.3);
+    inset 0 0 10px rgba(207, 168, 79, 0.25);
 }
 
 .silver-text {
-  background: linear-gradient(135deg, #4ade80 0%, #dcfce7 50%, #4ade80 100%);
+  background: linear-gradient(135deg, #b8913a 0%, #ecdba6 50%, #b8913a 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   font-weight: bold;
@@ -129,9 +137,8 @@ html, body {
 
 .website-shell {
   background:
-    radial-gradient(circle at 18% 14%, rgba(192, 192, 192, 0.19), transparent 38%),
-    radial-gradient(circle at 84% 72%, rgba(156, 163, 175, 0.16), transparent 42%),
-    linear-gradient(180deg, #ffffff 0%, #f9fafb 42%, #ffffff 100%);
+    radial-gradient(circle at 84% 72%, rgba(207, 168, 79, 0.05), transparent 42%),
+    #ffffff;
 }
 
 .section-floral-overlay {
@@ -143,23 +150,22 @@ html, body {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 20% 25%, rgba(192, 192, 192, 0.16), transparent 35%),
-    radial-gradient(circle at 78% 75%, rgba(156, 163, 175, 0.14), transparent 38%);
+    radial-gradient(circle at 78% 75%, rgba(207, 168, 79, 0.05), transparent 38%);
 }
 
 .paper-grain {
   background-image:
     radial-gradient(circle at 12% 18%, rgba(255, 255, 255, 0.85) 0.5px, transparent 0.8px),
-    radial-gradient(circle at 78% 42%, rgba(192, 192, 192, 0.2) 0.6px, transparent 0.9px),
-    radial-gradient(circle at 42% 76%, rgba(156, 163, 175, 0.1) 0.5px, transparent 0.8px);
+    radial-gradient(circle at 78% 42%, rgba(207, 168, 79, 0.25) 0.6px, transparent 0.9px),
+    radial-gradient(circle at 42% 76%, rgba(255, 255, 255, 0.6) 0.5px, transparent 0.8px);
   background-size: 9px 9px, 15px 15px, 18px 18px;
 }
 
 .paper-grain-strong {
   background-image:
     radial-gradient(circle at 22% 24%, rgba(255, 255, 255, 0.88) 0.55px, transparent 0.85px),
-    radial-gradient(circle at 70% 64%, rgba(192, 192, 192, 0.22) 0.65px, transparent 0.95px),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.75), rgba(249, 250, 251, 0.8));
+    radial-gradient(circle at 70% 64%, rgba(207, 168, 79, 0.25) 0.65px, transparent 0.95px),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.8));
   background-size: 8px 8px, 14px 14px, 100% 100%;
 }
 
