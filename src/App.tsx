@@ -4,7 +4,7 @@ import { Sparkles, MapPin, Calendar, Clock } from "lucide-react";
 
 /**
  * Premium White & Green Wedding Invitation Theme
- * Names: Amaya & Vihanga
+ * Names: Rashmi & Eranga
  * Background: White
  * Accents: Green
  */
@@ -130,7 +130,7 @@ function FloatingPetals({ disabled = false, vibrant = false }: { disabled?: bool
 }
 
 function CountdownTimer() {
-  const targetDate = new Date("May 13, 2027 17:02:00").getTime();
+  const targetDate = new Date("Dec 4, 2027 17:02:00").getTime();
   const [timeLeft, setTimeLeft] = useState(targetDate - Date.now());
 
   React.useEffect(() => {
@@ -371,20 +371,22 @@ export default function WeddingInvitation() {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 1, duration: 1 }}
-              className="relative z-[101] mt-auto mb-20 md:mb-24"
+              className="relative z-[101] mt-auto mb-16 md:mb-24"
             >
-              <div className="absolute -inset-4 bg-gradient-to-r from-theme-100 via-gold-100 to-theme-100 blur-2xl opacity-40 animate-pulse" />
+              <div className="absolute -inset-3 md:-inset-4 bg-gradient-to-r from-theme-100 via-gold-100 to-theme-100 blur-2xl opacity-40 animate-pulse" />
               <motion.button
                 whileHover={{ scale: 1.05, backgroundColor: "rgba(255, 255, 255, 1)" }}
                 whileTap={{ scale: 0.95 }}
                 onClick={openInvitation}
-                className="group relative flex flex-col items-center gap-4 bg-white/95 backdrop-blur-md border border-white/60 px-14 py-6 rounded-full text-stone-800 shadow-[0_20px_40px_-10px_rgba(0,0,0,0.12)] transition-all duration-500 hover:shadow-gold-200/30"
+                className="group relative flex flex-col items-center gap-2 md:gap-4 bg-white/95 backdrop-blur-md border border-gold-300/70 md:border-white/60 px-8 py-3.5 md:px-14 md:py-6 rounded-full text-stone-800 shadow-[0_12px_30px_-10px_rgba(29,68,48,0.25)] md:shadow-[0_20px_40px_-10px_rgba(0,0,0,0.12)] transition-all duration-500 hover:shadow-gold-200/30"
               >
-                <span className="font-cinzel text-[15px] tracking-[0.6em] uppercase font-bold bg-gradient-to-r from-theme-700 to-theme-900 bg-clip-text text-transparent">
+                {/* Thin inner gold ring (mobile) */}
+                <span className="md:hidden absolute inset-[3px] rounded-full border border-gold-200/80 pointer-events-none" />
+                <span className="font-cinzel text-[12px] md:text-[15px] tracking-[0.4em] md:tracking-[0.6em] pl-[0.4em] md:pl-[0.6em] uppercase font-bold bg-gradient-to-r from-theme-700 to-theme-900 bg-clip-text text-transparent whitespace-nowrap">
                   Open Invitation
                 </span>
-                <div className="w-10 h-[1.5px] bg-gradient-to-r from-gold-300 via-gold-400 to-gold-300 group-hover:w-20 transition-all duration-500" />
-                <span className="text-[10px] uppercase tracking-[0.4em] font-bold text-stone-400 animate-pulse">
+                <div className="w-8 md:w-10 h-px md:h-[1.5px] bg-gradient-to-r from-gold-300 via-gold-400 to-gold-300 group-hover:w-20 transition-all duration-500" />
+                <span className="text-[8px] md:text-[10px] uppercase tracking-[0.35em] md:tracking-[0.4em] pl-[0.35em] md:pl-[0.4em] font-bold text-gold-500 md:text-stone-400 animate-pulse">
                   Tap to Reveal
                 </span>
               </motion.button>
@@ -393,7 +395,7 @@ export default function WeddingInvitation() {
             {/* Monogram with color accent */}
             <div className="absolute top-12 left-1/2 -translate-x-1/2 z-10 pointer-events-none">
               <p className="font-cinzel text-[11px] tracking-[0.8em] font-bold uppercase flex flex-col items-center gap-3">
-                <span className="bg-gradient-to-r from-gold-500 via-gold-400 to-gold-500 bg-clip-text text-transparent">A & V</span>
+                <span className="bg-gradient-to-r from-gold-500 via-gold-400 to-gold-500 bg-clip-text text-transparent">R & E</span>
                 <span className="h-px w-8 bg-gradient-to-r from-transparent via-stone-300 to-transparent" />
               </p>
             </div>
@@ -463,7 +465,7 @@ export default function WeddingInvitation() {
                       transition={{ delay: 1, duration: 0.8 }}
                       className="font-playball text-[3rem] sm:text-[3.5rem] md:text-[5rem] text-stone-800 leading-[1.1] drop-shadow-sm"
                     >
-                      Amaya
+                      Rashmi
                     </motion.h1>
                     <motion.div
                       initial={{ scale: 0 }}
@@ -479,7 +481,7 @@ export default function WeddingInvitation() {
                       transition={{ delay: 1.4, duration: 0.8 }}
                       className="font-playball text-[3rem] sm:text-[3.5rem] md:text-[5rem] text-stone-800 leading-[1.1] drop-shadow-sm"
                     >
-                      Vihanga
+                      Eranga
                     </motion.h1>
 
                     <motion.div
@@ -591,9 +593,9 @@ export default function WeddingInvitation() {
                     <div className="relative z-10 space-y-4 py-8 md:py-12">
                       <div className="space-y-2">
                         <p className="text-[7px] md:text-[8px] uppercase tracking-[0.4em] font-bold text-stone-400">Beloved daughter of</p>
-                        <p className="text-[13px] md:text-sm font-cinzel text-stone-600 tracking-wide leading-relaxed">Mr. Weerasingha<br />& Mrs. Weerasingha</p>
+                        <p className="text-[13px] md:text-sm font-cinzel text-stone-600 tracking-wide leading-relaxed">Mr. Perera<br />& Mrs. Perera</p>
                       </div>
-                      <h3 className="text-[49px] md:text-7xl font-playball text-theme-800 group-hover:scale-110 transition-transform duration-700 pt-6 drop-shadow-sm">Amaya</h3>
+                      <h3 className="text-[49px] md:text-7xl font-playball text-theme-800 group-hover:scale-110 transition-transform duration-700 pt-6 drop-shadow-sm">Rashmi</h3>
                     </div>
                   </motion.div>
 
@@ -625,9 +627,9 @@ export default function WeddingInvitation() {
                     <div className="relative z-10 space-y-4 py-8 md:py-12">
                       <div className="space-y-2">
                         <p className="text-[7px] md:text-[8px] uppercase tracking-[0.4em] font-bold text-stone-400">Beloved son of</p>
-                        <p className="text-[13px] md:text-sm font-cinzel text-stone-600 tracking-wide leading-relaxed">Mr. Rajapaksha<br />& Mrs. Rajapaksha</p>
+                        <p className="text-[13px] md:text-sm font-cinzel text-stone-600 tracking-wide leading-relaxed">Mr. Fernando<br />& Mrs. Fernando</p>
                       </div>
-                      <h3 className="text-[49px] md:text-7xl font-playball text-theme-800 group-hover:scale-110 transition-transform duration-700 pt-6 drop-shadow-sm">Vihanga</h3>
+                      <h3 className="text-[49px] md:text-7xl font-playball text-theme-800 group-hover:scale-110 transition-transform duration-700 pt-6 drop-shadow-sm">Eranga</h3>
                     </div>
                   </motion.div>
                 </div>
@@ -645,8 +647,8 @@ export default function WeddingInvitation() {
                     <div className="flex flex-col items-center flex-1">
                       <Calendar className="w-6 h-6 md:w-8 md:h-8 text-gold-500 mb-2 md:mb-4 opacity-80" />
                       <p className="text-[9px] md:text-[10px] uppercase tracking-[0.3em] md:tracking-[0.4em] text-stone-400 font-bold mb-1 md:mb-3">The Date</p>
-                      <p className="font-cinzel text-[21px] md:text-3xl text-theme-900 tracking-widest font-bold whitespace-nowrap">2027.05.13</p>
-                      <p className="font-cinzel text-[19px] md:text-xl text-theme-600 tracking-[0.3em] font-normal mt-1 md:mt-2">THURSDAY</p>
+                      <p className="font-cinzel text-[21px] md:text-3xl text-theme-900 tracking-widest font-bold whitespace-nowrap">2027.12.04</p>
+                      <p className="font-cinzel text-[19px] md:text-xl text-theme-600 tracking-[0.3em] font-normal mt-1 md:mt-2">SATURDAY</p>
                     </div>
 
                     <div className="hidden md:flex flex-col items-center gap-3">
@@ -849,7 +851,7 @@ export default function WeddingInvitation() {
                     <div className="h-px w-16 md:w-24 bg-gradient-to-l from-transparent to-gold-300" />
                   </div>
                   <p className="text-stone-300 text-[15px] md:text-base max-w-md mx-auto leading-relaxed mb-16 tracking-wide font-light">
-                    We would be absolutely thrilled to celebrate with you. Kindly RSVP before April 28th.
+                    We would be absolutely thrilled to celebrate with you. Kindly RSVP before November 19th.
                   </p>
 
                   {/* Premium RSVP Form */}
@@ -932,7 +934,7 @@ export default function WeddingInvitation() {
                         Thank You
                       </div>
                       <p className="text-[9px] md:text-[11px] uppercase tracking-[0.8em] text-theme-600 font-bold relative z-10 bg-[#FFFFFF] px-6 py-2 rounded-full border border-theme-100/50 shadow-sm">With Love</p>
-                      <h3 className="font-playball text-[3.2rem] sm:text-6xl md:text-8xl text-theme-900 relative z-10 drop-shadow-sm px-4 pt-4 leading-none">Amaya & Vihanga</h3>
+                      <h3 className="font-playball text-[3.2rem] sm:text-6xl md:text-8xl text-theme-900 relative z-10 drop-shadow-sm px-4 pt-4 leading-none">Rashmi & Eranga</h3>
                     </div>
                   </motion.div>
                 </div>
@@ -941,7 +943,7 @@ export default function WeddingInvitation() {
               {/* Footer */}
               <footer className="py-20 border-t border-theme-200/30 text-center relative z-10 space-y-6">
                 <p className="text-[9px] md:text-[11px] uppercase tracking-[0.5em] text-stone-500 font-bold">
-                  © 2027 Amaya & Vihanga. All rights reserved.
+                  © 2027 Rashmi & Eranga. All rights reserved.
                 </p>
 
                 <div className="flex flex-col items-center gap-2 pt-8">
